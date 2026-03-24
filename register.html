@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register  Auth</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scene">
+      <div class="card" id="card">
+        <div class="card-header">
+          <div class="logo">È</div>
+          <h1>Create account</h1>
+          <p class="subtitle">Join us today</p>
+        </div>
+        <!-- error message here  -->
+        <div class="error-msg" id="error-msg"></div>
+        <div class="success-msg" id="success-msg"></div>
+
+        <!-- form  -->
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            placeholder="Jane Doe"
+            autocomplete="name"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrapper">
+            <input
+              type="password"
+              id="password"
+              placeholder="Min. 6 characters"
+            />
+            <button
+              class="toggle-pass"
+              id="toggle-pass"
+              type="button"
+              aria-label="Show password"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+          <div class="strength-bar">
+            <div class="strength-fill" id="strength-fill"></div>
+          </div>
+          <span class="strength-label" id="strength-label"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm">Confirm Password</label>
+          <input type="password" id="confirm" placeholder="""""""""" />
+        </div>
+
+        <button
+          class="btn-primary"
+          id="register-btn"
+        >
+          Create Account
+        </button>
+
+        <p class="switch-text">
+          Already have an account? <a href="login.html">Sign in</a>
+        </p>
+      </div>
+      <div class="bg-orb orb1"></div>
+      <div class="bg-orb orb2"></div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="register.js"></script>
+  </body>
+</html>

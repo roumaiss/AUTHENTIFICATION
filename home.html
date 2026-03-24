@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard  Auth</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dashboard-body">
+    <div class="dashboard" id="dashboard" style="opacity: 0">
+      <nav class="topbar">
+        <div class="nav-brand">� Auth</div>
+        <div class="nav-user">
+          <div class="avatar" id="avatar">J</div>
+          <span id="user-name-nav">User</span>
+          <button class="btn-logout" onclick="handleLogout()">Sign Out</button>
+        </div>
+      </nav>
+
+      <main class="dash-main">
+        <div class="welcome-block">
+          <p class="eyebrow">Good to see you</p>
+          <h2 id="welcome-name">Hello, User!</h2>
+          <p class="meta">
+            You're securely signed in � <span id="login-time"></span>
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="info-card">
+            <div class="info-icon"></div>
+            <div>
+              <p class="info-label">Email</p>
+              <p class="info-value" id="user-email"></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">=d</div>
+            <div>
+              <p class="info-label">Name</p>
+              <p class="info-value" id="user-fullname"></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">=�</div>
+            <div>
+              <p class="info-label">Session</p>
+              <p class="info-value">Active</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+      var session = getSession();
+      console.log("session", session);
+      if (!session) {
+        window.location.href = "login.html";
+      } else {
+        var dash = document.getElementById("dashboard");
+
+        document.getElementById("welcome-name").textContent =
+          "Hello, " + session.name + "!";
+        document.getElementById("user-name-nav").textContent = session.name;
+        document.getElementById("user-email").textContent = session.email;
+        document.getElementById("user-fullname").textContent = session.name;
+        document.getElementById("avatar").textContent = session.name
+          .charAt(0)
+          .toUpperCase();
+        document.getElementById("login-time").textContent =
+          new Date().toLocaleTimeString();
+
+        dash.style.transition = "opacity 0.5s ease";
+        dash.style.opacity = "1";
+      }
+
+      function handleLogout() {
+        logout();
+        window.location.href = "login.html";
+      }
+    </script>
+  </body>
+</html>

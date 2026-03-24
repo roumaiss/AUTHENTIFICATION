@@ -1,0 +1,17 @@
+2026-03-24 15:25:44 WARNING  [static_analyzer:31] Unsupported programming language: CSS. Skipping.
+2026-03-24 15:25:44 WARNING  [static_analyzer:31] Unsupported programming language: HTML. Skipping.
+2026-03-24 15:25:44 WARNING  [static_analyzer.typescript_config_scanner:50] No TypeScript configuration files found in C:\Users\R.amirouche\Desktop\deploye\AUTHENTIFICATION
+2026-03-24 15:25:44 INFO     [static_analyzer:57] No TypeScript config files found, using repository root
+2026-03-24 15:25:44 INFO     [static_analyzer:141] Starting LSP client for JavaScript
+2026-03-24 15:25:44 WARNING  [static_analyzer.lsp_client.typescript_client:47] node_modules not found in C:\Users\R.amirouche\Desktop\deploye\AUTHENTIFICATION
+2026-03-24 15:25:44 WARNING  [static_analyzer.lsp_client.typescript_client:52] package.json not found in C:\Users\R.amirouche\Desktop\deploye\AUTHENTIFICATION.
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.client:139] Starting server C:\Users\R.amirouche\AppData\Local\Programs\Microsoft VS Code\Code.exe C:\Users\R.amirouche\.codeboarding\servers\node_modules\typescript-language-server\lib\cli.mjs --stdio --log-level=2...
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.typescript_client:57] Initializing connection for javascript...
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.typescript_client:88] Initialization successful.
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.typescript_client:115] Found 3 TypeScript/JavaScript files
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.typescript_client:167] Opening sample files to bootstrap TypeScript project...
+2026-03-24 15:25:44 INFO     [static_analyzer.lsp_client.typescript_client:186] Waiting 8s for TypeScript server to initialize project...
+2026-03-24 15:25:52 INFO     [static_analyzer.lsp_client.typescript_client:191] TypeScript project successfully loaded!
+2026-03-24 15:25:52 INFO     [static_analyzer.lsp_client.client:460] Sending workspace configuration for javascript...
+2026-03-24 15:25:52 INFO     [static_analyzer.lsp_client.client:468] Workspace configuration sent for javascript
+2026-03-24 15:25:52 INFO     [codeboarding_pro.session:108] Session f1eac430-05d3-4d04-b719-f8441b3836af initialized: repo=c:\Users\R.amirouche\Desktop\deploye\AUTHENTIFICATION, project=AUTHENTIFICATION, output=c:\Users\R.amirouche\Desktop\deploye\AUTHENTIFICATION\.codeboarding
